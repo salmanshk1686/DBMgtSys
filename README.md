@@ -1,0 +1,1 @@
+A Database Management System (DBMS) protects data from unauthorized access by using authentication, permissions, and access control. It also tracks all changes using logs and can automatically send an alert email to the admin if any unauthorized user tries to modify or change data.
